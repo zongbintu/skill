@@ -1,0 +1,4 @@
+interface:
+  display_name: "可转债风险时间线"
+  short_description: "分析A股可转债风险事件、公告与时间线的结构化研究技能"
+  default_prompt: "使用 $china-convertible-bond-risk-timeline 分析某只可转债的风险时间线，并输出结构化结论。"
